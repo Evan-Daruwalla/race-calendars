@@ -1620,6 +1620,1718 @@ DESCRIPTION:F1: Abu Dhabi Grand Prix - Race
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:f1-2027-r1-bahrain-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270312T113000Z
+DTEND:20270312T123000Z
+SUMMARY:F1: Bahrain Grand Prix (TBC) - Practice 1
+LOCATION:Sakhir
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r1-bahrain-grand-prix-sprintqualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270312T143000Z
+DTEND:20270312T151500Z
+SUMMARY:F1: Bahrain Grand Prix (TBC) - Sprint Qualifying
+LOCATION:Sakhir
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Bahrain Grand Prix (TBC) - Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r1-bahrain-grand-prix-sprint@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270313T110000Z
+DTEND:20270313T113000Z
+SUMMARY:F1: Bahrain Grand Prix (TBC) - Sprint
+LOCATION:Sakhir
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Bahrain Grand Prix (TBC) - Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r1-bahrain-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270313T160000Z
+DTEND:20270313T170000Z
+SUMMARY:F1: Bahrain Grand Prix (TBC) - Qualifying
+LOCATION:Sakhir
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Bahrain Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r1-bahrain-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270314T150000Z
+DTEND:20270314T170000Z
+SUMMARY:F1: Bahrain Grand Prix (TBC) - Race
+LOCATION:Sakhir
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Bahrain Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r2-saudi-arabia-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270319T133000Z
+DTEND:20270319T143000Z
+SUMMARY:F1: Saudi Arabian Grand Prix (TBC) - Practice 1
+LOCATION:Jeddah
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r2-saudi-arabia-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270319T170000Z
+DTEND:20270319T180000Z
+SUMMARY:F1: Saudi Arabian Grand Prix (TBC) - Practice 2
+LOCATION:Jeddah
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r2-saudi-arabia-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270320T133000Z
+DTEND:20270320T143000Z
+SUMMARY:F1: Saudi Arabian Grand Prix (TBC) - Practice 3
+LOCATION:Jeddah
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r2-saudi-arabia-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270320T170000Z
+DTEND:20270320T180000Z
+SUMMARY:F1: Saudi Arabian Grand Prix (TBC) - Qualifying
+LOCATION:Jeddah
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Saudi Arabian Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r2-saudi-arabia-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270321T170000Z
+DTEND:20270321T190000Z
+SUMMARY:F1: Saudi Arabian Grand Prix (TBC) - Race
+LOCATION:Jeddah
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Saudi Arabian Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r3-australian-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270402T013000Z
+DTEND:20270402T023000Z
+SUMMARY:F1: Australian Grand Prix (TBC) - Practice 1
+LOCATION:Melbourne
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r3-australian-grand-prix-sprintqualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270402T043000Z
+DTEND:20270402T051500Z
+SUMMARY:F1: Australian Grand Prix (TBC) - Sprint Qualifying
+LOCATION:Melbourne
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Australian Grand Prix (TBC) - Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r3-australian-grand-prix-sprint@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270403T000000Z
+DTEND:20270403T003000Z
+SUMMARY:F1: Australian Grand Prix (TBC) - Sprint
+LOCATION:Melbourne
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Australian Grand Prix (TBC) - Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r3-australian-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270403T050000Z
+DTEND:20270403T060000Z
+SUMMARY:F1: Australian Grand Prix (TBC) - Qualifying
+LOCATION:Melbourne
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Australian Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r3-australian-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270404T040000Z
+DTEND:20270404T060000Z
+SUMMARY:F1: Australian Grand Prix (TBC) - Race
+LOCATION:Melbourne
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Australian Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r4-japanese-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270409T023000Z
+DTEND:20270409T033000Z
+SUMMARY:F1: Japanese Grand Prix (TBC) - Practice 1
+LOCATION:Suzuka
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r4-japanese-grand-prix-sprintqualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270409T053000Z
+DTEND:20270409T061500Z
+SUMMARY:F1: Japanese Grand Prix (TBC) - Sprint Qualifying
+LOCATION:Suzuka
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Japanese Grand Prix (TBC) - Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r4-japanese-grand-prix-sprint@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270410T010000Z
+DTEND:20270410T013000Z
+SUMMARY:F1: Japanese Grand Prix (TBC) - Sprint
+LOCATION:Suzuka
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Japanese Grand Prix (TBC) - Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r4-japanese-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270410T060000Z
+DTEND:20270410T070000Z
+SUMMARY:F1: Japanese Grand Prix (TBC) - Qualifying
+LOCATION:Suzuka
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Japanese Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r4-japanese-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270411T050000Z
+DTEND:20270411T070000Z
+SUMMARY:F1: Japanese Grand Prix (TBC) - Race
+LOCATION:Suzuka
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Japanese Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r5-chinese-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270416T033000Z
+DTEND:20270416T043000Z
+SUMMARY:F1: Chinese Grand Prix (TBC) - Practice 1
+LOCATION:Shanghai
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r5-chinese-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270416T080000Z
+DTEND:20270416T090000Z
+SUMMARY:F1: Chinese Grand Prix (TBC) - Practice 2
+LOCATION:Shanghai
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r5-chinese-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270417T043000Z
+DTEND:20270417T053000Z
+SUMMARY:F1: Chinese Grand Prix (TBC) - Practice 3
+LOCATION:Shanghai
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r5-chinese-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270417T070000Z
+DTEND:20270417T080000Z
+SUMMARY:F1: Chinese Grand Prix (TBC) - Qualifying
+LOCATION:Shanghai
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Chinese Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r5-chinese-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270418T070000Z
+DTEND:20270418T090000Z
+SUMMARY:F1: Chinese Grand Prix (TBC) - Race
+LOCATION:Shanghai
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Chinese Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r6-miami-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270430T160000Z
+DTEND:20270430T170000Z
+SUMMARY:F1: Miami Grand Prix (TBC) - Practice 1
+LOCATION:Miami
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r6-miami-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270430T210000Z
+DTEND:20270430T220000Z
+SUMMARY:F1: Miami Grand Prix (TBC) - Practice 2
+LOCATION:Miami
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r6-miami-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270501T173000Z
+DTEND:20270501T183000Z
+SUMMARY:F1: Miami Grand Prix (TBC) - Practice 3
+LOCATION:Miami
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r6-miami-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270501T200000Z
+DTEND:20270501T210000Z
+SUMMARY:F1: Miami Grand Prix (TBC) - Qualifying
+LOCATION:Miami
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Miami Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r6-miami-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270502T170000Z
+DTEND:20270502T190000Z
+SUMMARY:F1: Miami Grand Prix (TBC) - Race
+LOCATION:Miami
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Miami Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r7-canadian-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270521T163000Z
+DTEND:20270521T173000Z
+SUMMARY:F1: Canadian Grand Prix (TBC) - Practice 1
+LOCATION:Montreal
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r7-canadian-grand-prix-sprintqualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270521T203000Z
+DTEND:20270521T211500Z
+SUMMARY:F1: Canadian Grand Prix (TBC) - Sprint Qualifying
+LOCATION:Montreal
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Canadian Grand Prix (TBC) - Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r7-canadian-grand-prix-sprint@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270522T160000Z
+DTEND:20270522T163000Z
+SUMMARY:F1: Canadian Grand Prix (TBC) - Sprint
+LOCATION:Montreal
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Canadian Grand Prix (TBC) - Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r7-canadian-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270522T200000Z
+DTEND:20270522T210000Z
+SUMMARY:F1: Canadian Grand Prix (TBC) - Qualifying
+LOCATION:Montreal
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Canadian Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r7-canadian-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270523T200000Z
+DTEND:20270523T220000Z
+SUMMARY:F1: Canadian Grand Prix (TBC) - Race
+LOCATION:Montreal
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Canadian Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r8-monaco-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270604T113000Z
+DTEND:20270604T123000Z
+SUMMARY:F1: Monaco Grand Prix (TBC) - Practice 1
+LOCATION:Monte Carlo
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r8-monaco-grand-prix-sprintqualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270604T143000Z
+DTEND:20270604T151500Z
+SUMMARY:F1: Monaco Grand Prix (TBC) - Sprint Qualifying
+LOCATION:Monte Carlo
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Monaco Grand Prix (TBC) - Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r8-monaco-grand-prix-sprint@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270605T090000Z
+DTEND:20270605T093000Z
+SUMMARY:F1: Monaco Grand Prix (TBC) - Sprint
+LOCATION:Monte Carlo
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Monaco Grand Prix (TBC) - Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r8-monaco-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270605T140000Z
+DTEND:20270605T150000Z
+SUMMARY:F1: Monaco Grand Prix (TBC) - Qualifying
+LOCATION:Monte Carlo
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Monaco Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r8-monaco-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270606T130000Z
+DTEND:20270606T150000Z
+SUMMARY:F1: Monaco Grand Prix (TBC) - Race
+LOCATION:Monte Carlo
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Monaco Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r9-portuguese-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270618T103000Z
+DTEND:20270618T113000Z
+SUMMARY:F1: Portuguese Grand Prix (TBC) - Practice 1
+LOCATION:Portimao
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r9-portuguese-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270618T140000Z
+DTEND:20270618T150000Z
+SUMMARY:F1: Portuguese Grand Prix (TBC) - Practice 2
+LOCATION:Portimao
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r9-portuguese-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270619T110000Z
+DTEND:20270619T120000Z
+SUMMARY:F1: Portuguese Grand Prix (TBC) - Practice 3
+LOCATION:Portimao
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r9-portuguese-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270619T140000Z
+DTEND:20270619T150000Z
+SUMMARY:F1: Portuguese Grand Prix (TBC) - Qualifying
+LOCATION:Portimao
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Portuguese Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r9-portuguese-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270620T140000Z
+DTEND:20270620T160000Z
+SUMMARY:F1: Portuguese Grand Prix (TBC) - Race
+LOCATION:Portimao
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Portuguese Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10-british-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270702T113000Z
+DTEND:20270702T123000Z
+SUMMARY:F1: British Grand Prix (TBC) - Practice 1
+LOCATION:Silverstone
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10-british-grand-prix-sprintqualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270702T153000Z
+DTEND:20270702T161500Z
+SUMMARY:F1: British Grand Prix (TBC) - Sprint Qualifying
+LOCATION:Silverstone
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: British Grand Prix (TBC) - Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10-british-grand-prix-sprint@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270703T110000Z
+DTEND:20270703T113000Z
+SUMMARY:F1: British Grand Prix (TBC) - Sprint
+LOCATION:Silverstone
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: British Grand Prix (TBC) - Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10-british-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270703T150000Z
+DTEND:20270703T160000Z
+SUMMARY:F1: British Grand Prix (TBC) - Qualifying
+LOCATION:Silverstone
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: British Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10-british-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270704T140000Z
+DTEND:20270704T160000Z
+SUMMARY:F1: British Grand Prix (TBC) - Race
+LOCATION:Silverstone
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: British Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11-austrian-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270709T113000Z
+DTEND:20270709T123000Z
+SUMMARY:F1: Austrian Grand Prix (TBC) - Practice 1
+LOCATION:Spielberg
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11-austrian-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270709T150000Z
+DTEND:20270709T160000Z
+SUMMARY:F1: Austrian Grand Prix (TBC) - Practice 2
+LOCATION:Spielberg
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11-austrian-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270710T103000Z
+DTEND:20270710T113000Z
+SUMMARY:F1: Austrian Grand Prix (TBC) - Practice 3
+LOCATION:Spielberg
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11-austrian-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270710T140000Z
+DTEND:20270710T150000Z
+SUMMARY:F1: Austrian Grand Prix (TBC) - Qualifying
+LOCATION:Spielberg
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Austrian Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11-austrian-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270711T130000Z
+DTEND:20270711T150000Z
+SUMMARY:F1: Austrian Grand Prix (TBC) - Race
+LOCATION:Spielberg
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Austrian Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12-belgian-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270723T113000Z
+DTEND:20270723T123000Z
+SUMMARY:F1: Belgian Grand Prix (TBC) - Practice 1
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12-belgian-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270723T150000Z
+DTEND:20270723T160000Z
+SUMMARY:F1: Belgian Grand Prix (TBC) - Practice 2
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12-belgian-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270724T103000Z
+DTEND:20270724T113000Z
+SUMMARY:F1: Belgian Grand Prix (TBC) - Practice 3
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12-belgian-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270724T140000Z
+DTEND:20270724T150000Z
+SUMMARY:F1: Belgian Grand Prix (TBC) - Qualifying
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Belgian Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12-belgian-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270725T130000Z
+DTEND:20270725T150000Z
+SUMMARY:F1: Belgian Grand Prix (TBC) - Race
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Belgian Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13-hungarian-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270730T113000Z
+DTEND:20270730T123000Z
+SUMMARY:F1: Hungarian Grand Prix (TBC) - Practice 1
+LOCATION:Budapest
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13-hungarian-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270730T150000Z
+DTEND:20270730T160000Z
+SUMMARY:F1: Hungarian Grand Prix (TBC) - Practice 2
+LOCATION:Budapest
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13-hungarian-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270731T103000Z
+DTEND:20270731T113000Z
+SUMMARY:F1: Hungarian Grand Prix (TBC) - Practice 3
+LOCATION:Budapest
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13-hungarian-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270731T140000Z
+DTEND:20270731T150000Z
+SUMMARY:F1: Hungarian Grand Prix (TBC) - Qualifying
+LOCATION:Budapest
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Hungarian Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13-hungarian-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270801T130000Z
+DTEND:20270801T150000Z
+SUMMARY:F1: Hungarian Grand Prix (TBC) - Race
+LOCATION:Budapest
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Hungarian Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14-italian-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270903T103000Z
+DTEND:20270903T113000Z
+SUMMARY:F1: Italian Grand Prix (TBC) - Practice 1
+LOCATION:Monza
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14-italian-grand-prix-sprintqualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270903T133000Z
+DTEND:20270903T141500Z
+SUMMARY:F1: Italian Grand Prix (TBC) - Sprint Qualifying
+LOCATION:Monza
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Italian Grand Prix (TBC) - Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14-italian-grand-prix-sprint@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270904T090000Z
+DTEND:20270904T093000Z
+SUMMARY:F1: Italian Grand Prix (TBC) - Sprint
+LOCATION:Monza
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Italian Grand Prix (TBC) - Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14-italian-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270904T140000Z
+DTEND:20270904T150000Z
+SUMMARY:F1: Italian Grand Prix (TBC) - Qualifying
+LOCATION:Monza
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Italian Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14-italian-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270905T130000Z
+DTEND:20270905T150000Z
+SUMMARY:F1: Italian Grand Prix (TBC) - Race
+LOCATION:Monza
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Italian Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15-spanish-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270910T113000Z
+DTEND:20270910T123000Z
+SUMMARY:F1: Spanish Grand Prix (TBC) - Practice 1
+LOCATION:Madrid
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15-spanish-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270910T150000Z
+DTEND:20270910T160000Z
+SUMMARY:F1: Spanish Grand Prix (TBC) - Practice 2
+LOCATION:Madrid
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15-spanish-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270911T103000Z
+DTEND:20270911T113000Z
+SUMMARY:F1: Spanish Grand Prix (TBC) - Practice 3
+LOCATION:Madrid
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15-spanish-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270911T140000Z
+DTEND:20270911T150000Z
+SUMMARY:F1: Spanish Grand Prix (TBC) - Qualifying
+LOCATION:Madrid
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Spanish Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15-spanish-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270912T130000Z
+DTEND:20270912T150000Z
+SUMMARY:F1: Spanish Grand Prix (TBC) - Race
+LOCATION:Madrid
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Spanish Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16-azerbaijan-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270924T083000Z
+DTEND:20270924T093000Z
+SUMMARY:F1: Azerbaijan Grand Prix (TBC) - Practice 1
+LOCATION:Baku
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16-azerbaijan-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270924T120000Z
+DTEND:20270924T130000Z
+SUMMARY:F1: Azerbaijan Grand Prix (TBC) - Practice 2
+LOCATION:Baku
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16-azerbaijan-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270925T083000Z
+DTEND:20270925T093000Z
+SUMMARY:F1: Azerbaijan Grand Prix (TBC) - Practice 3
+LOCATION:Baku
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16-azerbaijan-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270925T120000Z
+DTEND:20270925T130000Z
+SUMMARY:F1: Azerbaijan Grand Prix (TBC) - Qualifying
+LOCATION:Baku
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Azerbaijan Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16-azerbaijan-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20270926T110000Z
+DTEND:20270926T130000Z
+SUMMARY:F1: Azerbaijan Grand Prix (TBC) - Race
+LOCATION:Baku
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Azerbaijan Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17-turkish-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271001T083000Z
+DTEND:20271001T093000Z
+SUMMARY:F1: Turkish Grand Prix (TBC) - Practice 1
+LOCATION:Istanbul
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17-turkish-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271001T120000Z
+DTEND:20271001T130000Z
+SUMMARY:F1: Turkish Grand Prix (TBC) - Practice 2
+LOCATION:Istanbul
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17-turkish-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271002T090000Z
+DTEND:20271002T100000Z
+SUMMARY:F1: Turkish Grand Prix (TBC) - Practice 3
+LOCATION:Istanbul
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17-turkish-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271002T120000Z
+DTEND:20271002T130000Z
+SUMMARY:F1: Turkish Grand Prix (TBC) - Qualifying
+LOCATION:Istanbul
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Turkish Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17-turkish-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271003T120000Z
+DTEND:20271003T140000Z
+SUMMARY:F1: Turkish Grand Prix (TBC) - Race
+LOCATION:Istanbul
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Turkish Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18-singapore-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271008T083000Z
+DTEND:20271008T093000Z
+SUMMARY:F1: Singapore Grand Prix (TBC) - Practice 1
+LOCATION:Singapore
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18-singapore-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271008T130000Z
+DTEND:20271008T140000Z
+SUMMARY:F1: Singapore Grand Prix (TBC) - Practice 2
+LOCATION:Singapore
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18-singapore-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271009T103000Z
+DTEND:20271009T113000Z
+SUMMARY:F1: Singapore Grand Prix (TBC) - Practice 3
+LOCATION:Singapore
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18-singapore-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271009T130000Z
+DTEND:20271009T140000Z
+SUMMARY:F1: Singapore Grand Prix (TBC) - Qualifying
+LOCATION:Singapore
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Singapore Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18-singapore-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271010T120000Z
+DTEND:20271010T140000Z
+SUMMARY:F1: Singapore Grand Prix (TBC) - Race
+LOCATION:Singapore
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Singapore Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19-us-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271022T173000Z
+DTEND:20271022T183000Z
+SUMMARY:F1: United States Grand Prix (TBC) - Practice 1
+LOCATION:Austin
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19-us-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271022T210000Z
+DTEND:20271022T220000Z
+SUMMARY:F1: United States Grand Prix (TBC) - Practice 2
+LOCATION:Austin
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19-us-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271023T173000Z
+DTEND:20271023T183000Z
+SUMMARY:F1: United States Grand Prix (TBC) - Practice 3
+LOCATION:Austin
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19-us-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271023T210000Z
+DTEND:20271023T220000Z
+SUMMARY:F1: United States Grand Prix (TBC) - Qualifying
+LOCATION:Austin
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: United States Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19-us-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271024T200000Z
+DTEND:20271024T220000Z
+SUMMARY:F1: United States Grand Prix (TBC) - Race
+LOCATION:Austin
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: United States Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20-mexican-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271029T183000Z
+DTEND:20271029T193000Z
+SUMMARY:F1: Mexican Grand Prix (TBC) - Practice 1
+LOCATION:Mexico City
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20-mexican-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271029T220000Z
+DTEND:20271029T230000Z
+SUMMARY:F1: Mexican Grand Prix (TBC) - Practice 2
+LOCATION:Mexico City
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20-mexican-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271030T173000Z
+DTEND:20271030T183000Z
+SUMMARY:F1: Mexican Grand Prix (TBC) - Practice 3
+LOCATION:Mexico City
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20-mexican-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271030T210000Z
+DTEND:20271030T220000Z
+SUMMARY:F1: Mexican Grand Prix (TBC) - Qualifying
+LOCATION:Mexico City
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Mexican Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20-mexican-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271031T200000Z
+DTEND:20271031T220000Z
+SUMMARY:F1: Mexican Grand Prix (TBC) - Race
+LOCATION:Mexico City
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Mexican Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21-brazilian-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271105T153000Z
+DTEND:20271105T163000Z
+SUMMARY:F1: Brazilian Grand Prix (TBC) - Practice 1
+LOCATION:Sao Paulo
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21-brazilian-grand-prix-sprintqualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271105T183000Z
+DTEND:20271105T191500Z
+SUMMARY:F1: Brazilian Grand Prix (TBC) - Sprint Qualifying
+LOCATION:Sao Paulo
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Brazilian Grand Prix (TBC) - Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21-brazilian-grand-prix-sprint@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271106T130000Z
+DTEND:20271106T133000Z
+SUMMARY:F1: Brazilian Grand Prix (TBC) - Sprint
+LOCATION:Sao Paulo
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Brazilian Grand Prix (TBC) - Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21-brazilian-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271106T180000Z
+DTEND:20271106T190000Z
+SUMMARY:F1: Brazilian Grand Prix (TBC) - Qualifying
+LOCATION:Sao Paulo
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Brazilian Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21-brazilian-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271107T170000Z
+DTEND:20271107T190000Z
+SUMMARY:F1: Brazilian Grand Prix (TBC) - Race
+LOCATION:Sao Paulo
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Brazilian Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22-las-vegas-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271119T003000Z
+DTEND:20271119T013000Z
+SUMMARY:F1: Las Vegas Grand Prix (TBC) - Practice 1
+LOCATION:Las Vegas
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22-las-vegas-grand-prix-fp2@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271119T040000Z
+DTEND:20271119T050000Z
+SUMMARY:F1: Las Vegas Grand Prix (TBC) - Practice 2
+LOCATION:Las Vegas
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22-las-vegas-grand-prix-fp3@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271120T003000Z
+DTEND:20271120T013000Z
+SUMMARY:F1: Las Vegas Grand Prix (TBC) - Practice 3
+LOCATION:Las Vegas
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22-las-vegas-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271120T040000Z
+DTEND:20271120T050000Z
+SUMMARY:F1: Las Vegas Grand Prix (TBC) - Qualifying
+LOCATION:Las Vegas
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Las Vegas Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22-las-vegas-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271121T040000Z
+DTEND:20271121T060000Z
+SUMMARY:F1: Las Vegas Grand Prix (TBC) - Race
+LOCATION:Las Vegas
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Las Vegas Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23-qatar-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271203T133000Z
+DTEND:20271203T143000Z
+SUMMARY:F1: Qatar Grand Prix (TBC) - Practice 1
+LOCATION:Doha
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23-qatar-grand-prix-sprintqualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271203T163000Z
+DTEND:20271203T171500Z
+SUMMARY:F1: Qatar Grand Prix (TBC) - Sprint Qualifying
+LOCATION:Doha
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Qatar Grand Prix (TBC) - Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23-qatar-grand-prix-sprint@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271204T130000Z
+DTEND:20271204T133000Z
+SUMMARY:F1: Qatar Grand Prix (TBC) - Sprint
+LOCATION:Doha
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Qatar Grand Prix (TBC) - Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23-qatar-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271204T180000Z
+DTEND:20271204T190000Z
+SUMMARY:F1: Qatar Grand Prix (TBC) - Qualifying
+LOCATION:Doha
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Qatar Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23-qatar-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271205T160000Z
+DTEND:20271205T180000Z
+SUMMARY:F1: Qatar Grand Prix (TBC) - Race
+LOCATION:Doha
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Qatar Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-abu-dhabi-grand-prix-fp1@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271210T093000Z
+DTEND:20271210T103000Z
+SUMMARY:F1: Abu Dhabi Grand Prix (TBC) - Practice 1
+LOCATION:Yas Marina
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-abu-dhabi-grand-prix-sprintqualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271210T123000Z
+DTEND:20271210T131500Z
+SUMMARY:F1: Abu Dhabi Grand Prix (TBC) - Sprint Qualifying
+LOCATION:Yas Marina
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Abu Dhabi Grand Prix (TBC) - Sprint Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-abu-dhabi-grand-prix-sprint@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271211T090000Z
+DTEND:20271211T093000Z
+SUMMARY:F1: Abu Dhabi Grand Prix (TBC) - Sprint
+LOCATION:Yas Marina
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Abu Dhabi Grand Prix (TBC) - Sprint
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-abu-dhabi-grand-prix-qualifying@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271211T140000Z
+DTEND:20271211T150000Z
+SUMMARY:F1: Abu Dhabi Grand Prix (TBC) - Qualifying
+LOCATION:Yas Marina
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:F1: Abu Dhabi Grand Prix (TBC) - Qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-abu-dhabi-grand-prix-gp@race-calendars
+DTSTAMP:20260910T000000Z
+DTSTART:20271212T130000Z
+DTEND:20271212T150000Z
+SUMMARY:F1: Abu Dhabi Grand Prix (TBC) - Race
+LOCATION:Yas Marina
+DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
+ 1 . End time is the typical session length.
+URL:https://github.com/sportstimes/f1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:F1: Abu Dhabi Grand Prix (TBC) - Race
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:formula-e-2026-r1-sao-paulo-eprix-practice2@race-calendars
 DTSTAMP:20260910T000000Z
 DTSTART:20251206T101000Z
@@ -6017,8 +7729,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motogp-2026-r21-Portugal-qualifying2@race-calendars
 DTSTAMP:20260910T000000Z
-DTSTART:20261121T111500Z
-DTEND:20261121T113000Z
+DTSTART:20261121T112000Z
+DTEND:20261121T113500Z
 SUMMARY:MotoGP: Portugal Grand Prix - Qualifying 2
 LOCATION:Portugal
 DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f
@@ -6033,8 +7745,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motogp-2026-r21-Portugal-sprint@race-calendars
 DTSTAMP:20260910T000000Z
-DTSTART:20261121T150000Z
-DTEND:20261121T160000Z
+DTSTART:20261121T143000Z
+DTEND:20261121T153000Z
 SUMMARY:MotoGP: Portugal Grand Prix - Sprint
 LOCATION:Portugal
 DESCRIPTION:Source: sportstimes/f1 (MIT)\, https://github.com/sportstimes/f

@@ -1,7 +1,7 @@
 {
   "f1": {
     "name": "Formula 1",
-    "events": 115
+    "events": 235
   },
   "formula-e": {
     "name": "Formula E",
@@ -33,6 +33,6 @@
   },
   "all": {
     "name": "All Racing (race-calendars)",
-    "events": 536
+    "events": 656
   }
 }
